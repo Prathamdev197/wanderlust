@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Custom utility styles */
+@layer base {
+  body {
+    font-family: 'Outfit', 'Inter', sans-serif;
+  }
+}
+
+/* Force standard neutral gray text selection across entire website */
+*::selection {
+  background-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+/* Leaflet Map custom fixes */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 1rem;
+  z-index: 10;
+}
