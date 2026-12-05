@@ -23,13 +23,13 @@ module.exports.signup = async (req, res) => {
 
   const token = jwt.sign(
     { id: newUser._id, username: newUser.username, email: newUser.email },
-    process.env.JWT_SECRET || "wanderlust_jwt_super_secret_key_2026",
+    process.env.JWT_SECRET || "basera_jwt_super_secret_key_2026",
     { expiresIn: "7d" }
   );
 
   res.status(201).json({
     success: true,
-    message: "Registration successful! Welcome to Wanderlust.",
+    message: "Registration successful! Welcome to Basera.",
     token,
     user: { id: newUser._id, username: newUser.username, email: newUser.email },
   });
@@ -56,7 +56,7 @@ module.exports.login = async (req, res) => {
 
   const token = jwt.sign(
     { id: user._id, username: user.username, email: user.email },
-    process.env.JWT_SECRET || "wanderlust_jwt_super_secret_key_2026",
+    process.env.JWT_SECRET || "basera_jwt_super_secret_key_2026",
     { expiresIn: "7d" }
   );
 

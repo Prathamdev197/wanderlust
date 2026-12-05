@@ -1,35 +1,37 @@
-# Wanderlust - Full Stack Airbnb Clone (MERN)
+# Basera - Map-Based Property Rental Platform (MERN)
 
-Wanderlust is a full-stack web application inspired by Airbnb, built using the MERN stack (MongoDB, Express, React, Node.js). It allows users to browse unique stays, search destinations, add their own property listings with images, leave real-time reviews, and view interactive map locations.
+**Basera** is a full-stack map-based property rental web application built using the MERN stack (**MongoDB, Express.js, React.js, Node.js**). It enables users to discover unique stays, filter and search properties, publish listings with cloud-hosted images, post real-time reviews, and explore property locations on interactive maps.
 
 ---
 
 ## 🚀 Features
 
-- **User Authentication & Authorization**: Secure signup, login, and JWT token-based authentication with bcrypt password hashing.
-- **Listings Management (CRUD)**: Create, view, edit, and delete property listings with image uploads.
-- **Interactive OpenStreetMap**: Integrated Leaflet.js map with dynamic geocoding for listing locations.
-- **Real-Time Reviews System**: Registered users can post and delete reviews with instant SPA state updates without page reloading.
-- **Smart Return-To Redirect**: Unauthenticated users are prompted to log in and automatically redirected back to their previous page.
-- **Tax Calculation Toggle**: Toggle button to calculate total stay price including 18% GST in real-time.
-- **Responsive Design**: Fully responsive layout tailored for mobile, tablet, and desktop screens using Tailwind CSS.
+- **Interactive Map Integration**: Integrated **OpenStreetMap** using **React Leaflet** and dynamic Nominatim geocoding to display property locations.
+- **Property Listings Management (CRUD)**: Create, browse, edit, and delete property listings with multi-format image uploads via **Cloudinary** and **Multer**.
+- **User Authentication & Authorization**: Secure signup and login with **JWT** authentication, `bcryptjs` password hashing, and custom middleware for route protection and ownership-based authorization.
+- **Request Security & Validation**: Input validation using **Joi** schemas and modular Express error handling across REST endpoints.
+- **Real-Time Reviews System**: Authenticated users can post and delete property reviews with instant UI updates.
+- **Search, Category Filtering & Price Breakdown**: Filter listings by category or search keywords, plus a real-time 18% GST price calculation toggle.
+- **Smart Return-To Redirect**: Prompts unauthenticated users to log in and redirects them back to their intended page.
+- **Responsive Design**: Mobile-first layout built with **Tailwind CSS**.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- **React.js** (Vite)
-- **Tailwind CSS** (Styling & Layouts)
-- **React Router DOM** (Client-side routing)
-- **React Leaflet** (OpenStreetMap integration)
-- **Lucide React** (Icons)
+- **React.js** (Vite) & **React Context API**
+- **Tailwind CSS**
+- **React Router DOM**
+- **React Leaflet** & **Leaflet** (OpenStreetMap)
+- **Axios** & **Lucide React**
 
 ### Backend
-- **Node.js** & **Express.js** (REST API)
-- **MongoDB Atlas** & **Mongoose** (Database)
-- **JSON Web Tokens (JWT)** & **Bcryptjs** (Authentication)
-- **Multer** & **Cloudinary** (Image storage)
+- **Node.js** & **Express.js** (Modular REST API)
+- **MongoDB Atlas** & **Mongoose** (Interconnected `User`, `Listing`, and `Review` schemas)
+- **JSON Web Tokens (JWT)** & **Bcryptjs**
+- **Joi** (Schema validation)
+- **Multer** & **Cloudinary** (Cloud image storage)
 
 ---
 
@@ -37,12 +39,13 @@ Wanderlust is a full-stack web application inspired by Airbnb, built using the M
 
 ### Prerequisites
 - Node.js installed on your machine
-- MongoDB Atlas database connection URI
+- MongoDB Atlas connection URI (or local MongoDB instance)
+- Cloudinary account credentials
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/Prathamdev197/wanderlust.git
-cd wanderlust
+git clone https://github.com/Prathamdev197/basera.git
+cd basera
 ```
 
 ### 2. Setup Backend
@@ -54,8 +57,8 @@ npm install
 Create a `.env` file inside the `backend/` folder:
 ```env
 PORT=8080
-ATLASDB_URL=mongodb+srv://<username>:<password>@cluster0.mongodb.net/wanderlust
-JWT_SECRET=wanderlust_jwt_super_secret_key_2026
+ATLASDB_URL=mongodb+srv://<username>:<password>@cluster0.mongodb.net/basera
+JWT_SECRET=your_jwt_secret_key
 CLOUD_NAME=your_cloudinary_cloud_name
 CLOUD_API_KEY=your_cloudinary_api_key
 CLOUD_API_SECRET=your_cloudinary_api_secret
@@ -81,4 +84,4 @@ The frontend app will launch at `http://localhost:5173`.
 ## 👤 Author & License
 
 Created and maintained by **Pratham Shende**.
-This project is licensed under the [ISC License](LICENSE).
+Licensed under the **ISC License**.

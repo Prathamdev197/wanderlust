@@ -21,7 +21,7 @@ export default function SignupPage({ showToast }) {
       const res = await API.post('/users/signup', { username, email, password });
       if (res.data.success) {
         login(res.data.token, res.data.user);
-        if (showToast) showToast(`Welcome to Wanderlust, ${res.data.user.username}!`, 'success');
+        if (showToast) showToast(`Welcome to Basera, ${res.data.user.username}!`, 'success');
         navigate('/listings');
       }
     } catch (err) {
@@ -41,7 +41,7 @@ export default function SignupPage({ showToast }) {
             <UserPlus className="w-7 h-7" />
           </div>
           <h1 className="text-2xl font-extrabold text-slate-900">Create your Account</h1>
-          <p className="text-xs text-slate-500 mt-1">Join Wanderlust to discover unique stays</p>
+          <p className="text-xs text-slate-500 mt-1">Join Basera to discover unique stays</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">

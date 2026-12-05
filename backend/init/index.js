@@ -7,7 +7,7 @@ const initData = require("./data.js");
 const Listing = require("../models/listing.js");
 const User = require("../models/user.js");
 
-const MONGO_URL = process.env.ATLASDB_URL || "mongodb://127.0.0.1:27017/wanderlust";
+const MONGO_URL = process.env.ATLASDB_URL || "mongodb://127.0.0.1:27017/basera";
 
 main()
   .then(() => {
@@ -51,7 +51,7 @@ const initDB = async () => {
         const query = encodeURIComponent(`${item.location}, ${item.country}`);
         const response = await fetch(`https://nominatim.openstreetmap.org/search?q=${query}&format=json&limit=1`, {
           headers: {
-            "User-Agent": "Wanderlust-Seeder-App"
+            "User-Agent": "Basera-Seeder-App"
           }
         });
         const data = await response.json();

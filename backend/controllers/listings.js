@@ -65,7 +65,7 @@ module.exports.createListing = async (req, res) => {
   try {
     const query = encodeURIComponent(newListing.location);
     const response = await fetch(`https://nominatim.openstreetmap.org/search?q=${query}&format=json&limit=1`, {
-      headers: { "User-Agent": "Wanderlust-MERN-Student-App" }
+      headers: { "User-Agent": "Basera-MERN-App" }
     });
     const data = await response.json();
     if (data && data.length > 0) {
@@ -96,7 +96,7 @@ module.exports.updateListing = async (req, res) => {
     try {
       const query = encodeURIComponent(listingData.location);
       const response = await fetch(`https://nominatim.openstreetmap.org/search?q=${query}&format=json&limit=1`, {
-        headers: { "User-Agent": "Wanderlust-MERN-Student-App" }
+        headers: { "User-Agent": "Basera-MERN-App" }
       });
       const data = await response.json();
       if (data && data.length > 0) {

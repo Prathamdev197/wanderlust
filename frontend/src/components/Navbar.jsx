@@ -47,7 +47,7 @@ export default function Navbar({ onSearch, showToast }) {
             <Link to="/" className="flex items-center gap-2 text-rose-600 hover:text-rose-700 transition shrink-0">
               <Compass className="w-7 h-7 sm:w-8 sm:h-8 stroke-[2.2]" />
               <span className="hidden sm:inline font-extrabold text-xl tracking-tight text-slate-900">
-                wanderlust
+                Basera
               </span>
             </Link>
 
@@ -73,7 +73,7 @@ export default function Navbar({ onSearch, showToast }) {
                 className="flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-slate-700 hover:text-rose-600 px-2 sm:px-3 py-2 rounded-full hover:bg-rose-50 transition cursor-pointer"
               >
                 <PlusCircle className="w-4 h-4 text-rose-500 shrink-0" />
-                <span className="hidden md:inline">Wanderlust your home</span>
+                <span className="hidden md:inline">List your property</span>
               </button>
 
               {/* User Profile Dropdown */}
@@ -154,7 +154,7 @@ export default function Navbar({ onSearch, showToast }) {
         isOpen={showLogoutModal}
         onClose={() => setShowLogoutModal(false)}
         onConfirm={handleLogoutConfirm}
-        title="Log out of Wanderlust?"
+        title="Log out of Basera?"
         message="Are you sure you want to log out of your account?"
         confirmText="Log Out"
         isDanger={false}

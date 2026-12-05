@@ -14,7 +14,7 @@ const reviewRouter = require("./routes/review");
 const userRouter = require("./routes/user");
 
 // Database URL Configuration
-const dbUrl = process.env.ATLASDB_URL || "mongodb://127.0.0.1:27017/wanderlust";
+const dbUrl = process.env.ATLASDB_URL || "mongodb://127.0.0.1:27017/basera";
 
 // Connect to MongoDB Atlas / Local MongoDB
 main()
@@ -41,12 +41,12 @@ app.use(express.urlencoded({ extended: true }));
 
 // Root welcome route for cloud health monitoring & root pings
 app.get("/", (req, res) => {
-  res.json({ success: true, message: "🚀 Wanderlust REST API Server is live and running smoothly!" });
+  res.json({ success: true, message: "🚀 Basera REST API Server is live and running smoothly!" });
 });
 
 // Health check route
 app.get("/api/health", (req, res) => {
-  res.json({ status: "OK", message: "Wanderlust Backend REST API is running smoothly!" });
+  res.json({ status: "OK", message: "Basera Backend REST API is running smoothly!" });
 });
 
 // API Routes Setup

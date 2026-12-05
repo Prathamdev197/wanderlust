@@ -7,7 +7,7 @@ const API = axios.create({
 
 // Axios Request Interceptor: Automatically attach JWT Token to Headers
 API.interceptors.request.use((config) => {
-  const token = localStorage.getItem('wanderlust_token');
+  const token = localStorage.getItem('basera_token');
   if (token) {
     config.headers.Authorization = `Bearer ${token}`;
   }
@@ -22,7 +22,7 @@ API.interceptors.response.use(
   (error) => {
     if (error.response && error.response.status === 401) {
       // Clear invalid token from localStorage
-      localStorage.removeItem('wanderlust_token');
+      localStorage.removeItem('basera_token');
     }
     return Promise.reject(error);
   }

@@ -5,7 +5,7 @@ const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
-  const [token, setToken] = useState(localStorage.getItem('wanderlust_token') || '');
+  const [token, setToken] = useState(localStorage.getItem('basera_token') || '');
   const [loading, setLoading] = useState(true);
 
   // Check user authentication status on initial app load
@@ -30,14 +30,14 @@ export const AuthProvider = ({ children }) => {
 
   // Login handler
   const login = (newToken, userData) => {
-    localStorage.setItem('wanderlust_token', newToken);
+    localStorage.setItem('basera_token', newToken);
     setToken(newToken);
     setUser(userData);
   };
 
   // Logout handler
   const logout = () => {
-    localStorage.removeItem('wanderlust_token');
+    localStorage.removeItem('basera_token');
     setToken('');
     setUser(null);
   };

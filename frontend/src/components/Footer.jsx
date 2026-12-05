@@ -9,10 +9,10 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3">
           <div className="flex items-center gap-2">
             <Compass className="w-5 h-5 text-rose-500" />
-            <span className="font-bold text-base text-white">wanderlust</span>
+            <span className="font-bold text-base text-white">Basera</span>
           </div>
           <span className="text-xs text-slate-400">
-            © 2026 Wanderlust, Inc.
+            © 2026 Basera. All rights reserved.
           </span>
         </div>
 

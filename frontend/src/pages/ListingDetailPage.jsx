@@ -174,7 +174,7 @@ export default function ListingDetailPage({ showToast }) {
         <div className="md:col-span-2 space-y-6">
           <div className="pb-6 border-b border-slate-200">
             <h2 className="text-lg font-bold text-slate-900">
-              Hosted by {listing.owner?.username || 'Wanderlust Host'}
+              Hosted by {listing.owner?.username || 'Basera Host'}
             </h2>
             <p className="text-xs text-slate-500 mt-1">Category: {listing.category || 'Trending'}</p>
           </div>
